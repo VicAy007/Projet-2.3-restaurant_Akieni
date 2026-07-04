@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Restaurant Congo Délices</title>
+<meta name="description" content="Menu de restaurant congolais en HTML5">
+</head>
+<body>
+<header>
+<h1>Restaurant Congo Délices</h1>
+<nav aria-label="Navigation principale">
+<ul>
+<li><a href="#entrees">Entrées</a></li>
+<li><a href="#plats">Plats</a></li>
+<li><a href="#desserts">Desserts</a></li>
+<li><a href="#boissons">Boissons</a></li>
+<li><a href="#reservation">Réservation</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<section aria-labelledby="special">
+<h2 id="special">Spécial du jour</h2>
+<article>
+<h3>Poulet Moambe</h3>
+<figure>
+<img src="images/moambe.jpg" alt="Poulet Moambe traditionnel" width="350">
+<figcaption>Notre spécialité du chef.</figcaption>
+</figure>
+<p>Poulet mijoté dans une sauce graine accompagné de riz.</p>
+<p><strong>Prix :</strong> 8 500 FCFA</p>
+</article>
+</section>
+<section id="entrees"><h2>Entrées</h2>
+<article><h3>Salade d'avocat</h3><p>Avocat frais, tomate, oignon.</p><p>2500 FCFA</p></article>
+<article><h3>Beignets de banane</h3><p>Servis chauds.</p><p>2000 FCFA</p></article>
+</section>
+<section id="plats"><h2>Plats principaux</h2>
+<article><h3>Saka-Saka</h3><p>Feuilles de manioc pilées.</p><p>5000 FCFA</p></article>
+<article><h3>Poisson braisé</h3><p>Poisson du fleuve.</p><p>7000 FCFA</p></article>
+<article><h3>Maboké</h3><p>Poisson cuit en papillote.</p><p>7500 FCFA</p></article>
+</section>
+<section id="desserts"><h2>Desserts</h2>
+<article><h3>Salade de fruits</h3><p>Fruits tropicaux.</p><p>2500 FCFA</p></article>
+</section>
+<section id="boissons"><h2>Boissons</h2>
+<article><h3>Jus de gingembre</h3><p>100% naturel.</p><p>1500 FCFA</p></article>
+<article><h3>Bissap</h3><p>Boisson à l'hibiscus.</p><p>1500 FCFA</p></article>
+</section>
+<section>
+<h2>Comparatif des prix</h2>
+<table>
+<caption>Prix moyens</caption>
+<thead><tr><th>Catégorie</th><th>À partir de</th><th>Jusqu'à</th></tr></thead>
+<tbody>
+<tr><td>Entrées</td><td>2000</td><td>3000</td></tr>
+<tr><td>Plats</td><td>5000</td><td>8500</td></tr>
+<tr><td>Desserts</td><td>2500</td><td>3500</td></tr>
+<tr><td>Boissons</td><td>1500</td><td>2500</td></tr>
+</tbody>
+</table>
+</section>
+<section>
+<h2>Horaires</h2>
+<dl><dt>Lundi - Vendredi</dt><dd>11h00 - 22h00</dd><dt>Week-end</dt><dd>10h00 - 23h00</dd></dl>
+</section>
+<aside>
+<h2>Nos engagements</h2>
+<ul><li>Produits locaux</li><li>Service rapide</li><li>Cuisine traditionnelle</li></ul>
+</aside>
+<section id="reservation">
+<h2>Réservation</h2>
+<form>
+<label for="nom">Nom</label><br>
+<input id="nom" name="nom" required><br>
+<label for="email">Email</label><br>
+<input type="email" id="email" name="email" required><br>
+<label for="date">Date</label><br>
+<input type="date" id="date" name="date" required><br>
+<label for="personnes">Nombre de personnes</label><br>
+<input type="number" id="personnes" min="1" max="20" required><br>
+<label for="message">Message</label><br>
+<textarea id="message" rows="5"></textarea><br>
+<button type="submit">Réserver</button>
+</form>
+</section>
+</main>
+<footer>
+
+<address>Pointe-Noire, République du Congo</address>
+</footer>
+</body>
+</html>
